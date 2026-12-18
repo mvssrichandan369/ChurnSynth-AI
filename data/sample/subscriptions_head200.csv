@@ -1,0 +1,201 @@
+subscription_id,customer_id,spell,start_date,end_date,status,churn_reason,cancellation_feedback
+S000001,C000001,1,2024-05-28,,active,,
+S000002,C000002,1,2024-07-07,,active,,
+S000003,C000003,1,2024-11-21,,active,,
+S000004,C000004,1,2025-01-07,,active,,
+S000005,C000005,1,2024-05-09,2025-06-30,churned,late_deliveries,Third late delivery in a row. Done with this.
+S000006,C000006,1,2025-02-14,2025-04-30,churned,late_deliveries,Delivery timing no longer works for my schedule.
+S000007,C000007,1,2024-03-22,,active,,
+S000008,C000008,1,2024-03-13,,active,,
+S000009,C000009,1,2024-11-03,,active,,
+S000010,C000010,1,2024-06-20,,active,,
+S000011,C000011,1,2024-05-07,,active,,
+S000012,C000012,1,2024-08-12,2024-11-30,churned,payment_failure,Subscription ended after repeated payment problems on my card.
+S000013,C000013,1,2025-01-07,,active,,
+S000014,C000014,1,2024-12-14,,active,,
+S000015,C000015,1,2024-12-22,,active,,
+S000016,C000016,1,2024-10-08,,active,,
+S000017,C000017,1,2024-07-12,2024-09-30,churned,price,You raised the price by 4 dollars with zero notice. I'm out.
+S000018,C000018,1,2024-06-22,2025-05-31,churned,late_deliveries,Delivery timing no longer works for my schedule.
+S000019,C000019,1,2024-09-06,2025-05-31,churned,late_deliveries,Delivery timing no longer works for my schedule.
+S000020,C000020,1,2024-12-02,,active,,
+S000021,C000021,1,2024-09-11,,active,,
+S000022,C000022,1,2024-01-04,2024-03-31,churned,late_deliveries,Delivery timing no longer works for my schedule.
+S000023,C000023,1,2024-11-07,,active,,
+S000024,C000024,1,2024-08-12,,active,,
+S000025,C000025,1,2024-10-01,2025-06-30,churned,payment_failure,Had 2 failed charges in a row. The whole experience was a mess.
+S000026,C000026,1,2025-02-10,,active,,
+S000027,C000027,1,2024-12-04,,active,,
+S000028,C000028,1,2024-04-15,,active,,
+S000029,C000029,1,2024-06-18,,active,,
+S000030,C000030,1,2025-02-03,2025-05-31,churned,repeated_skips,I was skipping most weeks so it made sense to stop.
+S000031,C000031,1,2024-02-19,2025-04-30,churned,repeated_skips,I've skipped the last 3 months. Easier to just cancel.
+S000032,C000032,1,2024-01-12,2024-06-30,churned,repeated_skips,I keep skipping boxes because I have too much stock. Not useful anymore.
+S000033,C000033,1,2024-02-22,,active,,
+S000034,C000034,1,2024-12-23,,active,,
+S000035,C000035,1,2024-09-17,2025-01-31,churned,payment_failure,Had 5 failed charges in a row. The whole experience was a mess.
+S000036,C000036,1,2024-04-15,2024-12-31,churned,late_deliveries,Third late delivery in a row. Done with this.
+S000037,C000037,1,2024-11-28,,active,,
+S000038,C000038,1,2024-12-03,2025-04-30,churned,low_engagement,Haven't used the service in 4 weeks. Not worth the money anymore.
+S000039,C000039,1,2024-11-28,,active,,
+S000040,C000040,1,2024-05-10,,active,,
+S000041,C000041,1,2024-05-09,2024-07-31,churned,low_engagement,I lost interest and stopped using Snack Box. Pointless to keep paying.
+S000042,C000042,1,2024-04-16,2025-03-31,churned,repeated_skips,I keep skipping boxes because I have too much stock. Not useful anymore.
+S000043,C000043,1,2024-07-19,,active,,
+S000044,C000044,1,2024-02-11,,active,,
+S000045,C000045,1,2024-09-14,2024-11-30,churned,low_engagement,I am not using it enough anymore. Might come back later.
+S000046,C000046,1,2024-04-07,2024-06-30,churned,repeated_skips,Not using the service enough to justify the cost.
+S000047,C000047,1,2024-09-09,2024-11-30,churned,price,Not worth the money anymore. Other services are cheaper.
+S000048,C000048,1,2024-01-08,,active,,
+S000049,C000049,1,2024-05-21,,active,,
+S000050,C000050,1,2024-01-05,2024-01-31,churned,repeated_skips,I keep skipping boxes because I have too much stock. Not useful anymore.
+S000051,C000051,1,2024-05-18,2024-10-31,churned,payment_failure,Had 2 failed charges in a row. The whole experience was a mess.
+S000052,C000052,1,2024-06-13,,active,,
+S000053,C000053,1,2024-07-15,2025-06-30,churned,low_engagement,I am not using it enough anymore. Might come back later.
+S000054,C000054,1,2024-04-01,,active,,
+S000055,C000055,1,2025-01-24,,active,,
+S000056,C000056,1,2024-12-23,,active,,
+S000057,C000057,1,2024-12-11,2025-03-31,churned,payment_failure,Had 2 failed charges in a row. The whole experience was a mess.
+S000058,C000058,1,2024-09-09,,active,,
+S000059,C000059,1,2024-10-18,,active,,
+S000060,C000060,1,2024-05-27,2025-04-30,churned,late_deliveries,Third late delivery in a row. Done with this.
+S000061,C000061,1,2024-06-28,,active,,
+S000062,C000062,1,2024-12-02,2025-01-31,churned,late_deliveries,Boxes kept arriving late and I stopped trusting the delivery.
+S000063,C000063,1,2024-09-28,2024-11-30,churned,late_deliveries,Too many late deliveries. I cannot rely on this service.
+S000064,C000064,1,2024-12-25,,active,,
+S000065,C000065,1,2024-07-15,,active,,
+S000066,C000066,1,2025-02-03,,active,,
+S000067,C000067,1,2024-07-06,,active,,
+S000068,C000068,1,2024-12-22,,active,,
+S000069,C000069,1,2024-03-09,2024-04-30,churned,late_deliveries,Boxes kept arriving late and I stopped trusting the delivery.
+S000070,C000070,1,2024-02-18,2024-12-31,churned,repeated_skips,I keep skipping boxes because I have too much stock. Not useful anymore.
+S000071,C000071,1,2024-12-22,2025-03-31,churned,payment_failure,Had 3 failed charges in a row. The whole experience was a mess.
+S000072,C000072,1,2024-08-19,,active,,
+S000073,C000073,1,2024-02-23,,active,,
+S000074,C000074,1,2024-02-10,2024-10-31,churned,late_deliveries,Delivery timing no longer works for my schedule.
+S000075,C000075,1,2024-08-12,,active,,
+S000076,C000076,1,2024-12-01,2025-03-31,churned,payment_failure,Subscription ended after repeated payment problems on my card.
+S000077,C000077,1,2024-01-01,,active,,
+S000078,C000078,1,2024-07-16,,active,,
+S000079,C000079,1,2024-05-28,,active,,
+S000080,C000080,1,2024-08-13,2025-05-31,churned,payment_failure,My payment kept failing and nobody helped me fix it.
+S000081,C000081,1,2025-02-15,,active,,
+S000082,C000082,1,2024-06-10,,active,,
+S000083,C000083,1,2024-09-27,,active,,
+S000084,C000084,1,2025-01-11,,active,,
+S000085,C000085,1,2024-11-17,2025-03-31,churned,seasonal_other,Moving house and cannot keep the subscription.
+S000086,C000086,1,2024-12-24,,active,,
+S000087,C000087,1,2024-04-04,2024-09-30,churned,late_deliveries,Too many late deliveries. I cannot rely on this service.
+S000088,C000088,1,2024-08-05,,active,,
+S000089,C000089,1,2025-02-06,,active,,
+S000090,C000090,1,2024-05-24,2025-01-31,churned,low_engagement,I lost interest and stopped using Snack Box. Pointless to keep paying.
+S000091,C000091,1,2024-05-01,,active,,
+S000092,C000092,1,2024-02-02,2025-02-28,churned,low_engagement,I lost interest and stopped using Snack Box. Pointless to keep paying.
+S000093,C000093,1,2024-09-16,,active,,
+S000094,C000094,1,2024-08-21,,active,,
+S000095,C000095,1,2025-01-26,,active,,
+S000096,C000096,1,2024-08-11,2024-10-31,churned,late_deliveries,Too many late deliveries. I cannot rely on this service.
+S000097,C000097,1,2024-09-27,,active,,
+S000098,C000098,1,2024-11-05,2024-12-31,churned,payment_failure,My payment kept failing and nobody helped me fix it.
+S000099,C000099,1,2024-11-24,2025-04-30,churned,payment_failure,Had 3 failed charges in a row. The whole experience was a mess.
+S000100,C000100,1,2025-02-08,,active,,
+S000101,C000101,1,2024-04-07,,active,,
+S000102,C000102,1,2024-05-17,2024-08-31,churned,payment_failure,Had 4 failed charges in a row. The whole experience was a mess.
+S000103,C000103,1,2024-11-26,,active,,
+S000104,C000104,1,2024-09-23,,active,,
+S000105,C000105,1,2024-06-23,2025-05-31,churned,seasonal_other,Moving house and cannot keep the subscription.
+S000106,C000106,1,2024-04-20,,active,,
+S000107,C000107,1,2024-06-04,,active,,
+S000108,C000108,1,2025-02-12,,active,,
+S000109,C000109,1,2024-09-18,2025-04-30,churned,payment_failure,Had 2 failed charges in a row. The whole experience was a mess.
+S000110,C000110,1,2024-12-22,,active,,
+S000111,C000111,1,2024-05-03,,active,,
+S000112,C000112,1,2024-08-07,2024-12-31,churned,payment_failure,My payment kept failing and nobody helped me fix it.
+S000113,C000113,1,2024-04-09,2024-12-31,churned,late_deliveries,Delivery timing no longer works for my schedule.
+S000114,C000114,1,2024-09-21,,active,,
+S000115,C000115,1,2024-03-19,,active,,
+S000116,C000116,1,2025-01-17,2025-03-31,churned,late_deliveries,Third late delivery in a row. Done with this.
+S000117,C000117,1,2024-03-23,,active,,
+S000118,C000118,1,2024-12-26,,active,,
+S000119,C000119,1,2024-02-25,,active,,
+S000120,C000120,1,2025-02-22,,active,,
+S000121,C000121,1,2025-01-14,2025-03-31,churned,price,Trimming my monthly expenses — Snack Box didn't make the cut this time.
+S000122,C000122,1,2024-11-18,2025-05-31,churned,payment_failure,My payment kept failing and nobody helped me fix it.
+S000123,C000123,1,2024-10-22,,active,,
+S000124,C000124,1,2024-07-08,2024-12-31,churned,late_deliveries,Boxes kept arriving late and I stopped trusting the delivery.
+S000125,C000125,1,2025-02-20,,active,,
+S000126,C000126,1,2024-01-06,2024-07-31,churned,payment_failure,My payment kept failing and nobody helped me fix it.
+S000127,C000127,1,2024-01-28,2024-12-31,churned,low_engagement,Haven't used the service in 2 weeks. Not worth the money anymore.
+S000128,C000128,1,2024-11-02,2024-12-31,churned,repeated_skips,I keep skipping boxes because I have too much stock. Not useful anymore.
+S000129,C000129,1,2024-10-11,,active,,
+S000130,C000130,1,2024-05-09,,active,,
+S000131,C000131,1,2024-07-16,,active,,
+S000132,C000132,1,2024-10-09,,active,,
+S000133,C000133,1,2024-07-24,,active,,
+S000134,C000134,1,2024-02-24,,active,,
+S000135,C000135,1,2024-01-03,,active,,
+S000136,C000136,1,2024-07-02,,active,,
+S000137,C000137,1,2024-08-18,,active,,
+S000138,C000138,1,2024-10-03,,active,,
+S000139,C000139,1,2025-02-08,,active,,
+S000140,C000140,1,2024-02-13,2024-08-31,churned,repeated_skips,I've skipped the last 2 months. Easier to just cancel.
+S000141,C000141,1,2024-05-15,2024-11-30,churned,payment_failure,Subscription ended after repeated payment problems on my card.
+S000142,C000142,1,2024-09-15,,active,,
+S000143,C000143,1,2024-06-21,,active,,
+S000144,C000144,1,2024-05-09,,active,,
+S000145,C000145,1,2024-05-28,2025-04-30,churned,seasonal_other,Taking a break for personal reasons. Might be back.
+S000146,C000146,1,2024-04-01,2025-03-31,churned,repeated_skips,I keep skipping boxes because I have too much stock. Not useful anymore.
+S000147,C000147,1,2024-10-21,,active,,
+S000148,C000148,1,2024-10-13,,active,,
+S000149,C000149,1,2024-11-13,,active,,
+S000150,C000150,1,2024-03-21,2025-02-28,churned,seasonal_other,Taking a break for personal reasons. Might be back.
+S000151,C000151,1,2024-03-21,,active,,
+S000152,C000152,1,2025-02-17,,active,,
+S000153,C000153,1,2024-05-13,2025-05-31,churned,low_engagement,I am not using it enough anymore. Might come back later.
+S000154,C000154,1,2024-10-02,2024-11-30,churned,late_deliveries,Third late delivery in a row. Done with this.
+S000155,C000155,1,2024-02-18,,active,,
+S000156,C000156,1,2024-11-01,,active,,
+S000157,C000157,1,2024-03-15,2025-02-28,churned,seasonal_other,Taking a break for personal reasons. Might be back.
+S000158,C000158,1,2024-07-27,2025-06-30,churned,seasonal_other,Moving house and cannot keep the subscription.
+S000159,C000159,1,2024-04-15,,active,,
+S000160,C000160,1,2024-07-27,2024-07-31,churned,late_deliveries,Too many late deliveries. I cannot rely on this service.
+S000161,C000161,1,2025-02-07,,active,,
+S000162,C000162,1,2024-05-01,2024-10-31,churned,payment_failure,Had 6 failed charges in a row. The whole experience was a mess.
+S000163,C000163,1,2024-03-12,2024-07-31,churned,late_deliveries,Boxes kept arriving late and I stopped trusting the delivery.
+S000164,C000164,1,2024-02-19,2024-06-30,churned,repeated_skips,Not using the service enough to justify the cost.
+S000165,C000165,1,2024-04-03,2024-09-30,churned,low_engagement,Haven't used the service in 2 weeks. Not worth the money anymore.
+S000166,C000166,1,2024-12-15,,active,,
+S000167,C000167,1,2024-04-11,,active,,
+S000168,C000168,1,2025-02-21,,active,,
+S000169,C000169,1,2024-05-18,2024-07-31,churned,low_engagement,I lost interest and stopped using Snack Box. Pointless to keep paying.
+S000170,C000170,1,2024-05-07,,active,,
+S000171,C000171,1,2024-12-23,,active,,
+S000172,C000172,1,2024-10-05,2025-01-31,churned,late_deliveries,Boxes kept arriving late and I stopped trusting the delivery.
+S000173,C000173,1,2024-08-27,2025-01-31,churned,seasonal_other,Taking a break for personal reasons. Might be back.
+S000174,C000174,1,2024-03-22,2024-08-31,churned,seasonal_other,Moving house and cannot keep the subscription.
+S000175,C000175,1,2024-11-15,,active,,
+S000176,C000176,1,2024-10-14,2024-12-31,churned,seasonal_other,"Cutting back after the holidays, nothing wrong with the service."
+S000177,C000177,1,2025-02-16,,active,,
+S000178,C000178,1,2025-02-07,,active,,
+S000179,C000179,1,2024-10-02,,active,,
+S000180,C000180,1,2024-05-12,,active,,
+S000181,C000181,1,2025-01-14,,active,,
+S000182,C000182,1,2024-03-05,,active,,
+S000183,C000183,1,2024-10-09,,active,,
+S000184,C000184,1,2024-03-27,2024-12-31,churned,low_engagement,"It stopped feeling useful to me, so I am cancelling."
+S000185,C000185,1,2024-08-16,2025-01-31,churned,low_engagement,I lost interest and stopped using Snack Box. Pointless to keep paying.
+S000186,C000186,1,2024-03-16,2024-08-31,churned,seasonal_other,Moving house and cannot keep the subscription.
+S000187,C000187,1,2025-02-07,,active,,
+S000188,C000188,1,2024-03-14,,active,,
+S000189,C000189,1,2024-10-08,,active,,
+S000190,C000190,1,2024-05-20,,active,,
+S000191,C000191,1,2025-02-17,,active,,
+S000192,C000192,1,2025-01-02,,active,,
+S000193,C000193,1,2025-01-12,,active,,
+S000194,C000194,1,2024-10-04,,active,,
+S000195,C000195,1,2024-06-01,,active,,
+S000196,C000196,1,2024-10-26,2025-04-30,churned,seasonal_other,Moving house and cannot keep the subscription.
+S000197,C000197,1,2024-02-07,,active,,
+S000198,C000198,1,2024-01-14,,active,,
+S000199,C000199,1,2024-08-09,,active,,
+S000200,C000200,1,2024-07-28,2024-09-30,churned,late_deliveries,Delivery timing no longer works for my schedule.

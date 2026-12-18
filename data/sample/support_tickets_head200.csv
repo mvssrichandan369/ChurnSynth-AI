@@ -1,0 +1,201 @@
+ticket_id,customer_id,subscription_id,created_date,category,sentiment_score,sentiment,resolution_time_hours,message,refund_issued
+T0000001,C003255,S003255,2024-01-03,late_delivery,-0.005,neutral,8.7,"Hello, Hi, order #301994 has not arrived yet. Can you tell me the expected delivery date? Cheers.",False
+T0000002,C002855,S002855,2024-01-06,general_inquiry,0.357,positive,16.9,"Hi team, Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.",False
+T0000003,C000126,S000126,2024-01-06,late_delivery,-0.292,negative,11.7,"Hello, Where is my box? Tracking has not moved for 5 days. I am really frustrated. Please advise.",False
+T0000004,C000135,S000135,2024-01-06,late_delivery,-0.632,negative,62.3,"Good morning, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling.",True
+T0000005,C003005,S003005,2024-01-09,late_delivery,-0.446,negative,22.6,"Hi team, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling.",False
+T0000006,C000860,S000860,2024-01-10,billing,0.468,positive,4.2,"Hello, Thanks for sorting out my billing issue so fast, much appreciated! Please advise.",False
+T0000007,C002513,S002513,2024-01-11,plan_change,0.202,neutral,7.6,Can I pause my Snack Box for a few weeks? Please advise.,False
+T0000008,C002493,S002493,2024-01-12,general_inquiry,0.361,positive,12.7,Just a quick question: can I gift a Snack Box to a friend? Love the service! Looking forward to your reply.,False
+T0000009,C003035,S003035,2024-01-13,billing,0.312,positive,30.4,"Thanks for sorting out my billing issue so fast, much appreciated!",False
+T0000010,C000077,S000077,2024-01-15,cancellation_request,-0.023,neutral,10.0,Can I get a pro-rated refund if I cancel mid-month on Snack Box? Please advise.,False
+T0000011,C000208,S000208,2024-01-15,billing,0.068,neutral,6.8,Can I switch to annual billing for Snack Box? Is it cheaper? Cheers.,False
+T0000012,C001477,S001477,2024-01-16,plan_change,0.407,positive,8.9,Thanks! I would like to upgrade my plan because I am enjoying the Snack Box so much.,False
+T0000013,C002412,S002412,2024-01-16,late_delivery,0.179,neutral,53.7,"Good morning, Hi, order #247427 has not arrived yet. Can you tell me the expected delivery date? Cheers.",False
+T0000014,C001047,S001047,2024-01-16,late_delivery,0.393,positive,20.8,"Hello, Thanks for the quick update on order #214581. The box arrived a day late but support was great. Thanks.",True
+T0000015,C001420,S001420,2024-01-17,late_delivery,0.074,neutral,31.2,"Good morning, Hi, order #185183 has not arrived yet. Can you tell me the expected delivery date? Thanks.",True
+T0000016,C000514,S000514,2024-01-17,general_inquiry,0.573,positive,22.8,"Good morning, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000017,C003066,S003066,2024-01-17,app_issue,-0.01,neutral,4.6,"The app shows the wrong box contents for next week, is that a bug? Looking forward to your reply.",False
+T0000018,C002493,S002493,2024-01-18,app_issue,0.056,neutral,36.5,"Good morning, How do I change my delivery day in the app? Thanks.",False
+T0000019,C003337,S003337,2024-01-19,late_delivery,-0.117,neutral,16.0,"Good morning, My Snack Box is a couple of days behind schedule. Could you check the status? Cheers.",False
+T0000020,C001013,S001013,2024-01-21,app_issue,0.289,positive,11.7,"Hey, Love the new app update! Customising my box is so much easier now. Please advise.",False
+T0000021,C001130,S001130,2024-01-22,billing,0.171,neutral,17.1,Can I switch to annual billing for Snack Box? Is it cheaper? Please advise.,False
+T0000022,C003337,S003337,2024-01-22,app_issue,0.745,positive,12.0,Love the new app update! Customising my box is so much easier now. Please advise.,False
+T0000023,C004992,S004992,2024-01-22,app_issue,-0.244,negative,59.9,"Hi team, I cannot log in and the reset email never arrives. Very frustrating. Thanks.",False
+T0000024,C001618,S001618,2024-01-23,missing_item,-0.506,negative,13.2,"Good morning, Half my Snack Box was not in the box. I want a refund.",False
+T0000025,C004761,S004761,2024-01-24,billing,-0.411,negative,39.9,"Good morning, I cancelled last month but was still charged for Snack Box. I want a refund immediately.",False
+T0000026,C000927,S000927,2024-01-26,billing,0.148,neutral,8.1,Can I switch to annual billing for Snack Box? Is it cheaper? Thanks.,False
+T0000027,C003077,S003077,2024-01-28,quality_issue,0.346,positive,38.1,"Just wanted to say the last Snack Box was fantastic, though one item was slightly damaged. Could I get a credit? Thanks.",False
+T0000028,C004062,S004062,2024-01-28,general_inquiry,0.544,positive,3.7,"Hi team, Just a quick question: can I gift a Snack Box to a friend? Love the service! Looking forward to your reply.",False
+T0000029,C003595,S003595,2024-02-01,late_delivery,0.296,positive,14.7,"Hi team, Thanks for the quick update on order #954166. The box arrived a day late but support was great. Looking forward to your reply.",False
+T0000030,C003013,S003013,2024-02-03,billing,0.164,neutral,5.5,Can I switch to annual billing for Snack Box? Is it cheaper? Cheers.,False
+T0000031,C001420,S001420,2024-02-03,billing,0.085,neutral,24.0,Can I switch to annual billing for Snack Box? Is it cheaper?,False
+T0000032,C003495,S003495,2024-02-03,general_inquiry,0.571,positive,19.7,"Hi team, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000033,C002994,S002994,2024-02-04,late_delivery,-0.062,neutral,21.8,"Hello, Hi, order #468543 has not arrived yet. Can you tell me the expected delivery date? Looking forward to your reply.",False
+T0000034,C003084,S003084,2024-02-04,general_inquiry,0.277,positive,15.1,"Hello, Just a quick question: can I gift a Snack Box to a friend? Love the service! Cheers.",False
+T0000035,C002555,S002555,2024-02-04,billing,-0.511,negative,24.7,"Hi team, Why was I billed an extra amount this month? My plan hasn't changed. Please advise.",False
+T0000036,C002329,S002329,2024-02-05,late_delivery,-0.554,negative,14.4,My Snack Box order #980454 arrived 5 days late and everything was warm. This is the second time. Not acceptable. Looking forward to your reply.,False
+T0000037,C000599,S000599,2024-02-05,general_inquiry,0.019,neutral,18.3,Is there a referral programme for the Snack Box? Thanks.,False
+T0000038,C002979,S002979,2024-02-05,late_delivery,-0.319,negative,50.8,My Snack Box order #307872 arrived 6 days late and everything was warm. This is the second time. Not acceptable.,True
+T0000039,C000501,S000501,2024-02-06,late_delivery,-0.028,neutral,4.4,"Hi, order #899389 has not arrived yet. Can you tell me the expected delivery date? Please advise.",False
+T0000040,C002624,S002624,2024-02-06,general_inquiry,0.624,positive,12.2,"Hello, Just a quick question: can I gift a Snack Box to a friend? Love the service! Cheers.",False
+T0000041,C003813,S003813,2024-02-07,general_inquiry,0.438,positive,8.6,"Hi team, Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.",False
+T0000042,C000906,S000906,2024-02-08,late_delivery,-0.121,neutral,15.2,"Hello, My Snack Box is a couple of days behind schedule. Could you check the status? Cheers.",True
+T0000043,C002759,S002759,2024-02-09,general_inquiry,0.927,positive,15.8,Just a quick question: can I gift a Snack Box to a friend? Love the service!,False
+T0000044,C000858,S000858,2024-02-09,cancellation_request,-0.283,negative,10.1,"Good morning, Please cancel my subscription. Deliveries keep being late and the price is too high. Thanks.",False
+T0000045,C002979,S002979,2024-02-10,late_delivery,-0.001,neutral,25.6,"Hi, order #568762 has not arrived yet. Can you tell me the expected delivery date? Please advise.",False
+T0000046,C002555,S002555,2024-02-10,billing,0.049,neutral,16.7,"Hey, Can I switch to annual billing for Snack Box? Is it cheaper?",False
+T0000047,C001651,S001651,2024-02-10,billing,0.28,positive,5.8,Got the refund - appreciate the quick resolution! Cheers.,False
+T0000048,C003357,S003357,2024-02-10,app_issue,-0.146,neutral,19.7,"Good morning, How do I change my delivery day in the app? Thanks.",False
+T0000049,C001061,S001061,2024-02-11,late_delivery,-0.235,negative,18.0,"Hi team, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling. Cheers.",False
+T0000050,C002493,S002493,2024-02-12,quality_issue,0.034,neutral,30.2,"Hi team, One item in order #601397 looked a bit bruised. Is that normal for the Snack Box?",False
+T0000051,C004112,S004112,2024-02-12,late_delivery,0.195,neutral,15.8,My Snack Box is a couple of days behind schedule. Could you check the status?,False
+T0000052,C000022,S000022,2024-02-12,missing_item,0.188,neutral,10.5,An item seems to be missing from order #296635. Can you check?,True
+T0000053,C001159,S001159,2024-02-12,plan_change,0.283,positive,5.5,"Good morning, Thanks! I would like to upgrade my plan because I am enjoying the Snack Box so much. Please advise.",False
+T0000054,C000197,S000197,2024-02-13,billing,-0.422,negative,24.4,I cancelled last month but was still charged for Snack Box. I want a refund immediately. Please advise.,False
+T0000055,C004003,S004003,2024-02-13,general_inquiry,0.611,positive,12.7,"Good morning, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000056,C003931,S003931,2024-02-14,quality_issue,-0.577,negative,48.2,"Good morning, Several items in my Snack Box were damaged or past their best. For this price I expected better. Thanks.",False
+T0000057,C000370,S000370,2024-02-14,billing,0.032,neutral,9.2,"Hi team, Could you explain the latest charge on my account for Snack Box?",False
+T0000058,C001839,S001839,2024-02-15,missing_item,-0.351,negative,59.7,Order #473487 was missing 4 items listed on the packing slip. This keeps happening. Thanks.,False
+T0000059,C004390,S004390,2024-02-15,late_delivery,-0.454,negative,19.5,My Snack Box order #947048 arrived 6 days late and everything was warm. This is the second time. Not acceptable. Cheers.,True
+T0000060,C003585,S003585,2024-02-15,late_delivery,-0.074,neutral,31.5,"Hey, My Snack Box is a couple of days behind schedule. Could you check the status? Cheers.",False
+T0000061,C003179,S003179,2024-02-15,quality_issue,-0.348,negative,61.3,"Hi team, The quality has dropped noticeably over the last 4 boxes. Very disappointed. Thanks.",True
+T0000062,C000578,S000578,2024-02-16,late_delivery,0.041,neutral,23.2,"Hi, order #655965 has not arrived yet. Can you tell me the expected delivery date? Looking forward to your reply.",True
+T0000063,C001488,S001488,2024-02-16,general_inquiry,0.325,positive,31.5,"Hey, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000064,C000369,S000369,2024-02-16,late_delivery,0.26,positive,16.9,"Hello, Thanks for the quick update on order #613754. The box arrived a day late but support was great. Please advise.",False
+T0000065,C000402,S000402,2024-02-16,billing,0.225,neutral,5.6,"Good morning, My payment did not go through. How can I update my card details?",False
+T0000066,C003939,S003939,2024-02-17,general_inquiry,0.295,positive,1.9,Just a quick question: can I gift a Snack Box to a friend? Love the service! Cheers.,False
+T0000067,C002341,S002341,2024-02-17,general_inquiry,0.791,positive,6.7,"Hey, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000068,C004703,S004703,2024-02-17,missing_item,-0.742,negative,57.4,Half my Snack Box was not in the box. I want a refund. Thanks.,False
+T0000069,C002792,S002792,2024-02-17,late_delivery,-1.0,negative,115.3,"Hey, My Snack Box order #157319 arrived 2 days late and everything was warm. This is the second time. Not acceptable.",False
+T0000070,C003585,S003585,2024-02-18,late_delivery,-0.124,neutral,17.6,My Snack Box is a couple of days behind schedule. Could you check the status? Thanks.,False
+T0000071,C004520,S004520,2024-02-19,cancellation_request,-0.458,negative,23.2,"Hi team, I want to cancel. I am not getting value from Snack Box any more. Please advise.",False
+T0000072,C003605,S003605,2024-02-20,general_inquiry,0.394,positive,10.9,Just a quick question: can I gift a Snack Box to a friend? Love the service! Cheers.,False
+T0000073,C004920,S004920,2024-02-21,cancellation_request,-0.243,negative,9.2,"Hello, Please cancel my subscription. Deliveries keep being late and the price is too high. Please advise.",False
+T0000074,C001364,S001364,2024-02-21,cancellation_request,-0.229,negative,9.3,I want to cancel. I am not getting value from Snack Box any more. Thanks.,False
+T0000075,C003035,S003035,2024-02-21,general_inquiry,0.136,neutral,10.0,Do you have any new flavours coming for the Snack Box? Please advise.,False
+T0000076,C003047,S003047,2024-02-21,late_delivery,-0.223,negative,20.5,"Good morning, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling. Cheers.",False
+T0000077,C002430,S002430,2024-02-21,plan_change,0.013,neutral,83.9,"Good morning, Can I pause my Snack Box for a few weeks?",False
+T0000078,C001081,S001081,2024-02-21,billing,-0.296,negative,10.5,"Good morning, Payment failed again even though my card is fine. This is really annoying. Cheers.",False
+T0000079,C003586,S003586,2024-02-21,general_inquiry,0.672,positive,7.0,"Hi team, Just a quick question: can I gift a Snack Box to a friend? Love the service! Cheers.",False
+T0000080,C004469,S004469,2024-02-22,late_delivery,-0.529,negative,38.3,Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling.,False
+T0000081,C001844,S001844,2024-02-22,general_inquiry,1.0,positive,18.3,"Hello, Just a quick question: can I gift a Snack Box to a friend? Love the service! Thanks.",False
+T0000082,C001236,S001236,2024-02-22,billing,-0.159,neutral,23.6,"Good morning, My payment did not go through. How can I update my card details? Cheers.",False
+T0000083,C002394,S002394,2024-02-22,billing,-0.132,neutral,15.2,"Hi team, Could you explain the latest charge on my account for Snack Box? Cheers.",False
+T0000084,C002240,S002240,2024-02-23,billing,-0.008,neutral,60.6,"Hi team, Can I switch to annual billing for Snack Box? Is it cheaper? Thanks.",False
+T0000085,C004739,S004739,2024-02-23,cancellation_request,-0.693,negative,9.2,I want to cancel. I am not getting value from Snack Box any more. Thanks.,False
+T0000086,C002616,S002616,2024-02-24,billing,-0.162,neutral,17.5,"Good morning, Can I switch to annual billing for Snack Box? Is it cheaper? Looking forward to your reply.",False
+T0000087,C000906,S000906,2024-02-24,late_delivery,-0.338,negative,27.5,My Snack Box order #176795 arrived 6 days late and everything was warm. This is the second time. Not acceptable.,True
+T0000088,C003066,S003066,2024-02-24,cancellation_request,-0.225,negative,10.8,"Hi team, I want to cancel. I am not getting value from Snack Box any more. Looking forward to your reply.",False
+T0000089,C004174,S004174,2024-02-24,quality_issue,-0.837,negative,25.6,"Hi team, Several items in my Snack Box were damaged or past their best. For this price I expected better. Thanks.",False
+T0000090,C004888,S004888,2024-02-25,general_inquiry,0.319,positive,12.1,"Hello, Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.",False
+T0000091,C000208,S000208,2024-02-25,late_delivery,0.003,neutral,9.5,"Hi team, Hi, order #430347 has not arrived yet. Can you tell me the expected delivery date? Looking forward to your reply.",False
+T0000092,C000255,S000255,2024-02-25,billing,0.761,positive,6.2,"Hello, Got the refund - appreciate the quick resolution! Cheers.",False
+T0000093,C002686,S002686,2024-02-25,quality_issue,-0.005,neutral,33.3,"Good morning, One item in order #948161 looked a bit bruised. Is that normal for the Snack Box? Looking forward to your reply.",False
+T0000094,C001151,S001151,2024-02-25,billing,0.021,neutral,18.2,"Hey, Can I switch to annual billing for Snack Box? Is it cheaper? Looking forward to your reply.",False
+T0000095,C003038,S003038,2024-02-26,billing,-0.273,negative,26.3,"Hi team, Payment failed again even though my card is fine. This is really annoying. Looking forward to your reply.",False
+T0000096,C000720,S000720,2024-02-26,plan_change,0.255,positive,20.1,"Hello, Thanks! I would like to upgrade my plan because I am enjoying the Snack Box so much.",False
+T0000097,C001608,S001608,2024-02-27,app_issue,0.015,neutral,16.8,"Hey, How do I change my delivery day in the app? Thanks.",False
+T0000098,C000906,S000906,2024-02-27,late_delivery,-0.417,negative,4.3,Where is my box? Tracking has not moved for 5 days. I am really frustrated. Looking forward to your reply.,True
+T0000099,C001812,S001812,2024-02-27,missing_item,-0.482,negative,17.8,"Hello, Order #236221 was missing 3 items listed on the packing slip. This keeps happening.",False
+T0000100,C002431,S002431,2024-02-28,general_inquiry,0.719,positive,8.3,Just a quick question: can I gift a Snack Box to a friend? Love the service! Looking forward to your reply.,False
+T0000101,C003067,S003067,2024-03-01,late_delivery,-0.087,neutral,28.1,"Hello, Hi, order #552671 has not arrived yet. Can you tell me the expected delivery date?",False
+T0000102,C001103,S001103,2024-03-01,late_delivery,-0.512,negative,5.9,Where is my box? Tracking has not moved for 4 days. I am really frustrated. Looking forward to your reply.,False
+T0000103,C002329,S002329,2024-03-02,cancellation_request,-0.131,neutral,3.7,"Good morning, Can I get a pro-rated refund if I cancel mid-month on Snack Box? Please advise.",False
+T0000104,C001903,S001903,2024-03-02,late_delivery,-0.053,neutral,17.0,"Hello, Hi, order #369500 has not arrived yet. Can you tell me the expected delivery date?",True
+T0000105,C003213,S003213,2024-03-02,cancellation_request,0.195,neutral,5.4,"Hello, Can I get a pro-rated refund if I cancel mid-month on Snack Box? Looking forward to your reply.",False
+T0000106,C001758,S001758,2024-03-03,missing_item,-0.639,negative,66.1,Half my Snack Box was not in the box. I want a refund. Please advise.,False
+T0000107,C003997,S003997,2024-03-04,late_delivery,-0.375,negative,23.4,"Good morning, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling.",True
+T0000108,C002393,S002393,2024-03-05,quality_issue,0.059,neutral,24.6,"Good morning, One item in order #769538 looked a bit bruised. Is that normal for the Snack Box? Cheers.",False
+T0000109,C002625,S002625,2024-03-05,general_inquiry,0.589,positive,8.8,"Hello, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000110,C002732,S002732,2024-03-05,late_delivery,0.043,neutral,37.4,"Hey, Hi, order #679238 has not arrived yet. Can you tell me the expected delivery date?",False
+T0000111,C000836,S000836,2024-03-06,app_issue,-1.0,negative,103.2,"Good morning, The app crashes every time I try to customise my Snack Box. Useless. Looking forward to your reply.",False
+T0000112,C001488,S001488,2024-03-07,general_inquiry,-0.183,neutral,8.8,"Hi team, Is there a referral programme for the Snack Box? Please advise.",False
+T0000113,C000248,S000248,2024-03-07,quality_issue,-0.111,neutral,14.6,One item in order #924036 looked a bit bruised. Is that normal for the Snack Box? Please advise.,False
+T0000114,C004888,S004888,2024-03-07,late_delivery,0.269,positive,7.8,"Good morning, Thanks for the quick update on order #446109. The box arrived a day late but support was great.",False
+T0000115,C002349,S002349,2024-03-09,missing_item,-0.053,neutral,29.3,"Good morning, An item seems to be missing from order #635288. Can you check?",True
+T0000116,C004566,S004566,2024-03-09,app_issue,-0.104,neutral,25.9,How do I change my delivery day in the app? Cheers.,False
+T0000117,C002759,S002759,2024-03-10,missing_item,0.116,neutral,6.3,"Hey, An item seems to be missing from order #544859. Can you check?",False
+T0000118,C004293,S004293,2024-03-10,billing,0.088,neutral,24.7,"Hey, Can I switch to annual billing for Snack Box? Is it cheaper? Looking forward to your reply.",False
+T0000119,C001053,S001053,2024-03-10,general_inquiry,0.643,positive,7.1,Just a quick question: can I gift a Snack Box to a friend? Love the service! Thanks.,False
+T0000120,C000511,S000511,2024-03-10,app_issue,0.431,positive,22.0,"Hi team, Love the new app update! Customising my box is so much easier now. Please advise.",False
+T0000121,C003213,S003213,2024-03-11,plan_change,-0.203,negative,22.8,"Hey, I tried to switch my plan three times and the app keeps rejecting it. Please do it manually. Cheers.",False
+T0000122,C004509,S004509,2024-03-11,quality_issue,0.247,neutral,58.0,"Hey, One item in order #405907 looked a bit bruised. Is that normal for the Snack Box? Thanks.",True
+T0000123,C002354,S002354,2024-03-11,general_inquiry,0.478,positive,8.1,Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.,False
+T0000124,C004237,S004237,2024-03-12,late_delivery,-0.011,neutral,10.6,My Snack Box is a couple of days behind schedule. Could you check the status? Cheers.,True
+T0000125,C000870,S000870,2024-03-12,general_inquiry,0.911,positive,8.4,Just a quick question: can I gift a Snack Box to a friend? Love the service! Looking forward to your reply.,False
+T0000126,C003077,S003077,2024-03-12,cancellation_request,0.253,positive,5.9,"Good morning, I am pausing for a while, nothing wrong, I just have too many boxes piled up. Thanks! Please advise.",False
+T0000127,C004789,S004789,2024-03-12,missing_item,-0.077,neutral,10.8,"Hello, An item seems to be missing from order #888239. Can you check?",True
+T0000128,C001196,S001196,2024-03-12,general_inquiry,-0.143,neutral,12.7,"Hello, Do you have any new flavours coming for the Snack Box?",False
+T0000129,C004554,S004554,2024-03-12,app_issue,-0.019,neutral,25.5,"Hi team, How do I change my delivery day in the app? Looking forward to your reply.",False
+T0000130,C001822,S001822,2024-03-13,general_inquiry,0.289,positive,16.1,"Good morning, Just a quick question: can I gift a Snack Box to a friend? Love the service! Looking forward to your reply.",False
+T0000131,C002513,S002513,2024-03-13,quality_issue,-0.589,negative,31.1,"Hey, Several items in my Snack Box were damaged or past their best. For this price I expected better. Looking forward to your reply.",False
+T0000132,C003045,S003045,2024-03-13,late_delivery,0.144,neutral,10.1,"Hi team, My Snack Box is a couple of days behind schedule. Could you check the status? Looking forward to your reply.",False
+T0000133,C000493,S000493,2024-03-13,quality_issue,-0.185,neutral,57.9,"Hello, One item in order #197065 looked a bit bruised. Is that normal for the Snack Box? Cheers.",True
+T0000134,C001529,S001529,2024-03-14,billing,0.217,neutral,24.8,"Hey, Can I switch to annual billing for Snack Box? Is it cheaper? Please advise.",False
+T0000135,C003633,S003633,2024-03-15,cancellation_request,-0.25,negative,11.2,"Hello, Please cancel my subscription. Deliveries keep being late and the price is too high. Looking forward to your reply.",False
+T0000136,C002793,S002793,2024-03-15,late_delivery,-0.321,negative,24.8,"Hello, Where is my box? Tracking has not moved for 2 days. I am really frustrated. Please advise.",False
+T0000137,C003863,S003863,2024-03-15,late_delivery,-0.051,neutral,4.3,My Snack Box is a couple of days behind schedule. Could you check the status? Please advise.,True
+T0000138,C000157,S000157,2024-03-15,general_inquiry,0.35,positive,23.7,Just a quick question: can I gift a Snack Box to a friend? Love the service! Thanks.,False
+T0000139,C003010,S003010,2024-03-15,billing,-0.257,negative,7.4,"Good morning, Payment failed again even though my card is fine. This is really annoying.",False
+T0000140,C004919,S004919,2024-03-15,general_inquiry,0.523,positive,14.4,"Hey, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000141,C001868,S001868,2024-03-16,general_inquiry,0.206,neutral,11.5,"Good morning, Is there a referral programme for the Snack Box? Cheers.",False
+T0000142,C000763,S000763,2024-03-16,late_delivery,-0.055,neutral,15.6,"Hello, My Snack Box is a couple of days behind schedule. Could you check the status?",False
+T0000143,C000480,S000480,2024-03-16,late_delivery,-0.24,negative,15.0,"Hi team, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling.",True
+T0000144,C001411,S001411,2024-03-16,late_delivery,-0.196,neutral,32.1,"Hi, order #548829 has not arrived yet. Can you tell me the expected delivery date?",False
+T0000145,C000300,S000300,2024-03-16,quality_issue,-0.519,negative,49.8,"Good morning, The quality has dropped noticeably over the last 3 boxes. Very disappointed.",False
+T0000146,C004237,S004237,2024-03-16,missing_item,0.033,neutral,15.6,An item seems to be missing from order #914593. Can you check? Thanks.,True
+T0000147,C001079,S001079,2024-03-16,quality_issue,-0.359,negative,23.9,"Hello, Several items in my Snack Box were damaged or past their best. For this price I expected better.",False
+T0000148,C002759,S002759,2024-03-17,billing,-0.331,negative,43.1,"Good morning, Why was I billed an extra amount this month? My plan hasn't changed. Please advise.",False
+T0000149,C003332,S003332,2024-03-17,app_issue,0.15,neutral,14.7,"Good morning, The app shows the wrong box contents for next week, is that a bug?",False
+T0000150,C004518,S004518,2024-03-17,late_delivery,-0.1,neutral,12.0,My Snack Box is a couple of days behind schedule. Could you check the status? Cheers.,True
+T0000151,C004518,S004518,2024-03-17,general_inquiry,-0.293,negative,54.2,"Hello, Nobody replied to my last question about the Snack Box. Is anyone there?",False
+T0000152,C001754,S001754,2024-03-17,late_delivery,-0.129,neutral,22.8,"Good morning, Hi, order #446132 has not arrived yet. Can you tell me the expected delivery date? Looking forward to your reply.",False
+T0000153,C000119,S000119,2024-03-18,cancellation_request,0.171,neutral,3.7,What is the process to cancel my subscription and when is the last charge? Cheers.,False
+T0000154,C004060,S004060,2024-03-18,general_inquiry,0.601,positive,19.8,Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.,False
+T0000155,C004669,S004669,2024-03-18,missing_item,-0.598,negative,11.9,Order #627686 was missing 3 items listed on the packing slip. This keeps happening. Looking forward to your reply.,True
+T0000156,C004770,S004770,2024-03-19,quality_issue,-0.735,negative,113.1,The quality has dropped noticeably over the last 5 boxes. Very disappointed. Thanks.,False
+T0000157,C000673,S000673,2024-03-19,app_issue,0.071,neutral,19.2,"Good morning, How do I change my delivery day in the app? Looking forward to your reply.",False
+T0000158,C002625,S002625,2024-03-19,missing_item,0.095,neutral,7.7,"Hello, An item seems to be missing from order #818023. Can you check?",True
+T0000159,C001063,S001063,2024-03-19,cancellation_request,0.063,neutral,2.0,"Hey, What is the process to cancel my subscription and when is the last charge? Please advise.",False
+T0000160,C002624,S002624,2024-03-20,app_issue,0.135,neutral,26.1,"The app shows the wrong box contents for next week, is that a bug?",False
+T0000161,C004069,S004069,2024-03-20,plan_change,0.606,positive,5.6,"Hey, Thanks! I would like to upgrade my plan because I am enjoying the Snack Box so much.",False
+T0000162,C000480,S000480,2024-03-20,late_delivery,0.005,neutral,4.5,"Hey, My Snack Box is a couple of days behind schedule. Could you check the status? Looking forward to your reply.",False
+T0000163,C001022,S001022,2024-03-20,billing,-0.105,neutral,4.4,My payment did not go through. How can I update my card details?,False
+T0000164,C000894,S000894,2024-03-20,missing_item,0.208,neutral,17.2,"Hey, An item seems to be missing from order #578529. Can you check? Looking forward to your reply.",False
+T0000165,C001364,S001364,2024-03-21,late_delivery,0.107,neutral,13.4,"Hi, order #534512 has not arrived yet. Can you tell me the expected delivery date? Looking forward to your reply.",False
+T0000166,C000134,S000134,2024-03-21,app_issue,0.292,positive,14.9,"Hello, Love the new app update! Customising my box is so much easier now. Thanks.",False
+T0000167,C004618,S004618,2024-03-21,plan_change,0.423,positive,19.0,Thanks! I would like to upgrade my plan because I am enjoying the Snack Box so much.,False
+T0000168,C003994,S003994,2024-03-21,quality_issue,-0.546,negative,39.4,Several items in my Snack Box were damaged or past their best. For this price I expected better.,True
+T0000169,C001725,S001725,2024-03-21,app_issue,0.196,neutral,19.9,"The app shows the wrong box contents for next week, is that a bug? Looking forward to your reply.",False
+T0000170,C000926,S000926,2024-03-22,billing,-0.241,negative,19.0,I cancelled last month but was still charged for Snack Box. I want a refund immediately. Thanks.,False
+T0000171,C001706,S001706,2024-03-22,late_delivery,-0.337,negative,21.1,"Hi team, Where is my box? Tracking has not moved for 3 days. I am really frustrated. Cheers.",False
+T0000172,C000932,S000932,2024-03-22,app_issue,0.233,neutral,5.3,"Hi team, The app shows the wrong box contents for next week, is that a bug? Thanks.",False
+T0000173,C003639,S003639,2024-03-22,general_inquiry,-0.142,neutral,28.4,Do you have any new flavours coming for the Snack Box?,False
+T0000174,C004775,S004775,2024-03-23,quality_issue,-0.464,negative,36.0,"Hi team, Several items in my Snack Box were damaged or past their best. For this price I expected better. Please advise.",True
+T0000175,C004992,S004992,2024-03-23,general_inquiry,0.349,positive,4.9,"Hello, Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.",False
+T0000176,C002521,S002521,2024-03-23,late_delivery,-0.271,negative,44.9,Where is my box? Tracking has not moved for 6 days. I am really frustrated. Thanks.,True
+T0000177,C002909,S002909,2024-03-23,plan_change,0.046,neutral,4.7,"Hi team, I would like to move from my current plan to a different one. What are the options? Looking forward to your reply.",False
+T0000178,C000742,S000742,2024-03-24,billing,-0.387,negative,8.5,Payment failed again even though my card is fine. This is really annoying. Thanks.,False
+T0000179,C000753,S000753,2024-03-24,missing_item,-0.079,neutral,15.1,An item seems to be missing from order #926822. Can you check? Thanks.,False
+T0000180,C003535,S003535,2024-03-24,cancellation_request,-0.167,neutral,2.4,What is the process to cancel my subscription and when is the last charge? Please advise.,False
+T0000181,C002832,S002832,2024-03-24,billing,0.136,neutral,12.4,"Hi team, Could you explain the latest charge on my account for Snack Box? Looking forward to your reply.",False
+T0000182,C004079,S004079,2024-03-24,general_inquiry,0.644,positive,5.2,"Hey, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000183,C002140,S002140,2024-03-24,billing,-0.237,negative,45.8,"Hi team, Why was I billed an extra amount this month? My plan hasn't changed.",False
+T0000184,C003788,S003788,2024-03-25,late_delivery,-0.536,negative,22.6,"Hey, Delivery was late AGAIN. I plan my week around this Snack Box. Fix this or I am cancelling.",False
+T0000185,C003173,S003173,2024-03-25,general_inquiry,-0.083,neutral,36.0,"Hello, Do you have any new flavours coming for the Snack Box? Thanks.",False
+T0000186,C001253,S001253,2024-03-25,app_issue,0.046,neutral,13.8,"Hi team, How do I change my delivery day in the app? Cheers.",False
+T0000187,C003173,S003173,2024-03-25,late_delivery,0.358,positive,16.3,"Hello, Thanks for the quick update on order #590553. The box arrived a day late but support was great.",True
+T0000188,C001938,S001938,2024-03-25,general_inquiry,0.155,neutral,8.4,"Hey, Is there a referral programme for the Snack Box? Please advise.",False
+T0000189,C002523,S002523,2024-03-25,general_inquiry,0.337,positive,40.6,"Good morning, Just a quick question: can I gift a Snack Box to a friend? Love the service!",False
+T0000190,C004618,S004618,2024-03-26,cancellation_request,0.045,neutral,8.0,What is the process to cancel my subscription and when is the last charge? Looking forward to your reply.,False
+T0000191,C003045,S003045,2024-03-26,billing,-0.301,negative,12.5,"Hey, I was charged twice for order #935143 and my card was declined on the retry. Please fix this immediately. Please advise.",False
+T0000192,C002007,S002007,2024-03-27,general_inquiry,0.553,positive,12.5,Just a quick question: can I gift a Snack Box to a friend? Love the service! Please advise.,False
+T0000193,C001706,S001706,2024-03-27,late_delivery,0.064,neutral,11.7,"Hello, My Snack Box is a couple of days behind schedule. Could you check the status? Thanks.",False
+T0000194,C004622,S004622,2024-03-27,general_inquiry,0.655,positive,12.0,Just a quick question: can I gift a Snack Box to a friend? Love the service! Looking forward to your reply.,False
+T0000195,C004588,S004588,2024-03-27,late_delivery,-0.258,negative,65.8,"Good morning, My Snack Box order #723676 arrived 5 days late and everything was warm. This is the second time. Not acceptable. Cheers.",False
+T0000196,C004736,S004736,2024-03-27,quality_issue,-0.137,neutral,15.8,One item in order #637945 looked a bit bruised. Is that normal for the Snack Box? Looking forward to your reply.,False
+T0000197,C000341,S000341,2024-03-28,general_inquiry,0.352,positive,21.3,Just a quick question: can I gift a Snack Box to a friend? Love the service!,False
+T0000198,C003847,S003847,2024-04-01,general_inquiry,0.121,neutral,18.1,"Hey, Do you have any new flavours coming for the Snack Box?",False
+T0000199,C004806,S004806,2024-04-01,app_issue,-0.27,negative,19.9,"Hello, I cannot log in and the reset email never arrives. Very frustrating. Looking forward to your reply.",False
+T0000200,C004112,S004112,2024-04-01,late_delivery,0.221,neutral,4.6,"Good morning, My Snack Box is a couple of days behind schedule. Could you check the status? Thanks.",False

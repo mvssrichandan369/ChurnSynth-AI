@@ -1,0 +1,201 @@
+customer_id,age,gender,city,region,signup_date,acquisition_channel,plan_type,price,currency,discount_used
+C000001,37,Female,Chicago,Midwest,2024-05-28,referral,annual,407.9,USD,False
+C000002,24,Female,New York,Northeast,2024-07-07,organic_search,annual,407.9,USD,False
+C000003,42,Male,Boston,Northeast,2024-11-21,email_campaign,annual,407.9,USD,False
+C000004,43,Male,Boston,Northeast,2025-01-07,referral,annual,407.9,USD,False
+C000005,18,Female,Minneapolis,Midwest,2024-05-09,referral,monthly,39.99,USD,False
+C000006,21,Female,New York,Northeast,2025-02-14,affiliate,monthly,39.99,USD,True
+C000007,35,Female,Portland,West,2024-03-22,organic_search,monthly,39.99,USD,False
+C000008,31,Male,Boston,Northeast,2024-03-13,organic_search,quarterly,111.57,USD,True
+C000009,34,Non-binary,Houston,South,2024-11-03,paid_social,quarterly,111.57,USD,True
+C000010,25,Female,Seattle,West,2024-06-20,email_campaign,monthly,39.99,USD,False
+C000011,43,Female,New York,Northeast,2024-05-07,organic_search,annual,407.9,USD,False
+C000012,42,Female,Atlanta,South,2024-08-12,email_campaign,monthly,39.99,USD,False
+C000013,35,Female,Los Angeles,West,2025-01-07,referral,quarterly,111.57,USD,False
+C000014,45,Male,Miami,South,2024-12-14,referral,annual,407.9,USD,False
+C000015,39,Female,Chicago,Midwest,2024-12-22,referral,quarterly,111.57,USD,False
+C000016,25,Female,Denver,West,2024-10-08,organic_search,quarterly,111.57,USD,True
+C000017,38,Female,Phoenix,West,2024-07-12,paid_social,quarterly,111.57,USD,True
+C000018,24,Female,Houston,South,2024-06-22,email_campaign,quarterly,111.57,USD,False
+C000019,43,Male,New York,Northeast,2024-09-06,paid_social,quarterly,111.57,USD,False
+C000020,34,Male,New York,Northeast,2024-12-02,referral,monthly,39.99,USD,False
+C000021,32,Male,Los Angeles,West,2024-09-11,marketplace,monthly,39.99,USD,True
+C000022,27,Female,Columbus,Midwest,2024-01-04,organic_search,quarterly,111.57,USD,False
+C000023,46,Male,Boston,Northeast,2024-11-07,referral,quarterly,111.57,USD,False
+C000024,32,Female,Miami,South,2024-08-12,paid_social,quarterly,111.57,USD,True
+C000025,30,Male,Seattle,West,2024-10-01,organic_search,monthly,39.99,USD,False
+C000026,30,Male,New York,Northeast,2025-02-10,marketplace,monthly,39.99,USD,False
+C000027,39,Female,New York,Northeast,2024-12-04,marketplace,monthly,39.99,USD,False
+C000028,38,Male,Houston,South,2024-04-15,paid_social,annual,407.9,USD,True
+C000029,38,Female,Phoenix,West,2024-06-18,marketplace,monthly,39.99,USD,False
+C000030,38,Male,Atlanta,South,2025-02-03,organic_search,monthly,39.99,USD,False
+C000031,55,Female,Seattle,West,2024-02-19,marketplace,monthly,39.99,USD,False
+C000032,30,Female,New York,Northeast,2024-01-12,affiliate,monthly,39.99,USD,False
+C000033,29,Female,Columbus,Midwest,2024-02-22,organic_search,monthly,39.99,USD,False
+C000034,26,Female,Houston,South,2024-12-23,influencer,quarterly,111.57,USD,False
+C000035,40,Female,Columbus,Midwest,2024-09-17,email_campaign,monthly,39.99,USD,False
+C000036,45,Female,Atlanta,South,2024-04-15,paid_social,monthly,39.99,USD,True
+C000037,33,Male,Los Angeles,West,2024-11-28,paid_social,monthly,39.99,USD,False
+C000038,26,Female,Columbus,Midwest,2024-12-03,influencer,monthly,39.99,USD,True
+C000039,26,Female,Denver,West,2024-11-28,organic_search,annual,407.9,USD,False
+C000040,41,Non-binary,Boston,Northeast,2024-05-10,organic_search,annual,407.9,USD,False
+C000041,41,Male,Austin,South,2024-05-09,paid_social,quarterly,111.57,USD,True
+C000042,39,Female,Houston,South,2024-04-16,email_campaign,annual,407.9,USD,False
+C000043,27,Female,Miami,South,2024-07-19,paid_social,monthly,39.99,USD,False
+C000044,36,Male,New York,Northeast,2024-02-11,referral,annual,407.9,USD,False
+C000045,35,Male,Portland,West,2024-09-14,organic_search,monthly,39.99,USD,False
+C000046,36,Female,Seattle,West,2024-04-07,organic_search,quarterly,111.57,USD,True
+C000047,43,Male,Los Angeles,West,2024-09-09,influencer,quarterly,111.57,USD,True
+C000048,36,Female,Seattle,West,2024-01-08,organic_search,monthly,39.99,USD,False
+C000049,41,Female,Boston,Northeast,2024-05-21,influencer,monthly,39.99,USD,True
+C000050,35,Male,Miami,South,2024-01-05,paid_social,monthly,39.99,USD,False
+C000051,37,Male,Columbus,Midwest,2024-05-18,influencer,monthly,39.99,USD,False
+C000052,40,Male,Seattle,West,2024-06-13,paid_social,monthly,39.99,USD,False
+C000053,19,Female,Chicago,Midwest,2024-07-15,affiliate,annual,407.9,USD,True
+C000054,31,Female,Chicago,Midwest,2024-04-01,organic_search,monthly,39.99,USD,False
+C000055,29,Female,Phoenix,West,2025-01-24,affiliate,monthly,39.99,USD,False
+C000056,28,Female,New York,Northeast,2024-12-23,paid_social,monthly,39.99,USD,False
+C000057,31,Female,Denver,West,2024-12-11,organic_search,monthly,39.99,USD,False
+C000058,49,Female,Minneapolis,Midwest,2024-09-09,referral,monthly,39.99,USD,False
+C000059,25,Female,Phoenix,West,2024-10-18,paid_social,monthly,39.99,USD,False
+C000060,44,Male,Seattle,West,2024-05-27,referral,quarterly,111.57,USD,True
+C000061,18,Female,Austin,South,2024-06-28,email_campaign,monthly,39.99,USD,False
+C000062,31,Female,Chicago,Midwest,2024-12-02,email_campaign,monthly,39.99,USD,False
+C000063,36,Male,New York,Northeast,2024-09-28,influencer,monthly,39.99,USD,False
+C000064,40,Female,New York,Northeast,2024-12-25,marketplace,quarterly,111.57,USD,True
+C000065,41,Male,New York,Northeast,2024-07-15,referral,annual,407.9,USD,False
+C000066,42,Female,Austin,South,2025-02-03,organic_search,monthly,39.99,USD,True
+C000067,31,Female,Houston,South,2024-07-06,email_campaign,quarterly,111.57,USD,False
+C000068,29,Male,Chicago,Midwest,2024-12-22,paid_social,annual,407.9,USD,False
+C000069,43,Male,Chicago,Midwest,2024-03-09,organic_search,monthly,39.99,USD,False
+C000070,32,Male,Portland,West,2024-02-18,organic_search,monthly,39.99,USD,False
+C000071,21,Male,New York,Northeast,2024-12-22,paid_social,monthly,39.99,USD,False
+C000072,23,Female,Minneapolis,Midwest,2024-08-19,paid_social,monthly,39.99,USD,False
+C000073,25,Male,Atlanta,South,2024-02-23,paid_social,quarterly,111.57,USD,False
+C000074,39,Male,New York,Northeast,2024-02-10,influencer,quarterly,111.57,USD,False
+C000075,35,Non-binary,Seattle,West,2024-08-12,email_campaign,quarterly,111.57,USD,False
+C000076,41,Female,New York,Northeast,2024-12-01,marketplace,monthly,39.99,USD,False
+C000077,30,Female,Phoenix,West,2024-01-01,organic_search,quarterly,111.57,USD,True
+C000078,36,Male,Raleigh,South,2024-07-16,organic_search,monthly,39.99,USD,False
+C000079,40,Female,Los Angeles,West,2024-05-28,influencer,monthly,39.99,USD,False
+C000080,31,Female,Phoenix,West,2024-08-13,organic_search,monthly,39.99,USD,False
+C000081,39,Female,Los Angeles,West,2025-02-15,paid_social,quarterly,111.57,USD,True
+C000082,27,Female,Houston,South,2024-06-10,influencer,quarterly,111.57,USD,False
+C000083,30,Female,Atlanta,South,2024-09-27,email_campaign,quarterly,111.57,USD,False
+C000084,30,Female,Phoenix,West,2025-01-11,organic_search,quarterly,111.57,USD,False
+C000085,22,Female,Austin,South,2024-11-17,influencer,monthly,39.99,USD,False
+C000086,39,Female,Miami,South,2024-12-24,influencer,monthly,39.99,USD,False
+C000087,29,Male,Chicago,Midwest,2024-04-04,affiliate,quarterly,111.57,USD,False
+C000088,34,Female,Chicago,Midwest,2024-08-05,paid_social,annual,407.9,USD,True
+C000089,39,Female,Houston,South,2025-02-06,email_campaign,monthly,39.99,USD,False
+C000090,38,Female,New York,Northeast,2024-05-24,email_campaign,monthly,39.99,USD,False
+C000091,41,Female,Houston,South,2024-05-01,paid_social,annual,407.9,USD,False
+C000092,33,Non-binary,New York,Northeast,2024-02-02,influencer,monthly,39.99,USD,True
+C000093,30,Male,Austin,South,2024-09-16,influencer,monthly,39.99,USD,False
+C000094,33,Female,Denver,West,2024-08-21,paid_social,monthly,39.99,USD,False
+C000095,18,Female,Austin,South,2025-01-26,referral,monthly,39.99,USD,False
+C000096,20,Female,Phoenix,West,2024-08-11,paid_social,quarterly,111.57,USD,False
+C000097,21,Female,New York,Northeast,2024-09-27,email_campaign,quarterly,111.57,USD,False
+C000098,24,Female,New York,Northeast,2024-11-05,organic_search,monthly,39.99,USD,False
+C000099,38,Female,Phoenix,West,2024-11-24,referral,monthly,39.99,USD,False
+C000100,25,Female,Los Angeles,West,2025-02-08,organic_search,quarterly,111.57,USD,True
+C000101,30,Male,Denver,West,2024-04-07,influencer,monthly,39.99,USD,False
+C000102,47,Female,Phoenix,West,2024-05-17,influencer,monthly,39.99,USD,True
+C000103,30,Female,Denver,West,2024-11-26,referral,monthly,39.99,USD,False
+C000104,41,Female,Denver,West,2024-09-23,referral,annual,407.9,USD,False
+C000105,25,Female,Denver,West,2024-06-23,paid_social,annual,407.9,USD,False
+C000106,32,Female,Denver,West,2024-04-20,paid_social,monthly,39.99,USD,False
+C000107,24,Female,New York,Northeast,2024-06-04,email_campaign,quarterly,111.57,USD,False
+C000108,31,Female,New York,Northeast,2025-02-12,organic_search,annual,407.9,USD,False
+C000109,42,Female,Houston,South,2024-09-18,email_campaign,monthly,39.99,USD,False
+C000110,18,Male,Miami,South,2024-12-22,influencer,annual,407.9,USD,True
+C000111,38,Male,Los Angeles,West,2024-05-03,affiliate,monthly,39.99,USD,False
+C000112,36,Female,Columbus,Midwest,2024-08-07,paid_social,monthly,39.99,USD,False
+C000113,28,Female,Minneapolis,Midwest,2024-04-09,referral,quarterly,111.57,USD,False
+C000114,20,Male,Los Angeles,West,2024-09-21,organic_search,monthly,39.99,USD,False
+C000115,35,Male,Chicago,Midwest,2024-03-19,affiliate,quarterly,111.57,USD,False
+C000116,29,Female,Los Angeles,West,2025-01-17,influencer,quarterly,111.57,USD,False
+C000117,36,Female,Chicago,Midwest,2024-03-23,influencer,monthly,39.99,USD,False
+C000118,34,Female,Houston,South,2024-12-26,email_campaign,quarterly,111.57,USD,False
+C000119,50,Male,Houston,South,2024-02-25,paid_social,annual,407.9,USD,False
+C000120,32,Female,Minneapolis,Midwest,2025-02-22,influencer,quarterly,111.57,USD,False
+C000121,24,Female,New York,Northeast,2025-01-14,email_campaign,quarterly,111.57,USD,True
+C000122,36,Female,Chicago,Midwest,2024-11-18,organic_search,monthly,39.99,USD,True
+C000123,36,Female,Columbus,Midwest,2024-10-22,marketplace,monthly,39.99,USD,False
+C000124,48,Female,Columbus,Midwest,2024-07-08,affiliate,monthly,39.99,USD,False
+C000125,42,Male,Los Angeles,West,2025-02-20,marketplace,quarterly,111.57,USD,True
+C000126,38,Female,New York,Northeast,2024-01-06,email_campaign,quarterly,111.57,USD,True
+C000127,49,Female,Houston,South,2024-01-28,paid_social,annual,407.9,USD,False
+C000128,22,Female,New York,Northeast,2024-11-02,influencer,monthly,39.99,USD,True
+C000129,28,Male,Seattle,West,2024-10-11,organic_search,annual,407.9,USD,False
+C000130,25,Female,Los Angeles,West,2024-05-09,email_campaign,annual,407.9,USD,False
+C000131,30,Female,Salt Lake City,West,2024-07-16,organic_search,quarterly,111.57,USD,False
+C000132,20,Female,Seattle,West,2024-10-09,affiliate,quarterly,111.57,USD,True
+C000133,40,Male,Columbus,Midwest,2024-07-24,paid_social,monthly,39.99,USD,True
+C000134,32,Male,Phoenix,West,2024-02-24,organic_search,monthly,39.99,USD,True
+C000135,19,Male,Columbus,Midwest,2024-01-03,organic_search,monthly,39.99,USD,False
+C000136,24,Male,Seattle,West,2024-07-02,email_campaign,monthly,39.99,USD,False
+C000137,37,Female,Houston,South,2024-08-18,organic_search,monthly,39.99,USD,False
+C000138,42,Female,Houston,South,2024-10-03,organic_search,quarterly,111.57,USD,False
+C000139,54,Female,Seattle,West,2025-02-08,organic_search,monthly,39.99,USD,False
+C000140,63,Male,Los Angeles,West,2024-02-13,paid_social,monthly,39.99,USD,False
+C000141,38,Male,Portland,West,2024-05-15,marketplace,monthly,39.99,USD,True
+C000142,24,Female,New York,Northeast,2024-09-15,referral,quarterly,111.57,USD,False
+C000143,18,Male,Chicago,Midwest,2024-06-21,paid_social,annual,407.9,USD,False
+C000144,37,Female,Minneapolis,Midwest,2024-05-09,organic_search,monthly,39.99,USD,False
+C000145,26,Female,Houston,South,2024-05-28,organic_search,quarterly,111.57,USD,False
+C000146,30,Female,Atlanta,South,2024-04-01,paid_social,annual,407.9,USD,True
+C000147,28,Male,Minneapolis,Midwest,2024-10-21,organic_search,quarterly,111.57,USD,False
+C000148,33,Male,Los Angeles,West,2024-10-13,organic_search,quarterly,111.57,USD,True
+C000149,45,Female,Chicago,Midwest,2024-11-13,organic_search,quarterly,111.57,USD,False
+C000150,36,Male,Phoenix,West,2024-03-21,paid_social,annual,407.9,USD,False
+C000151,32,Male,Los Angeles,West,2024-03-21,email_campaign,monthly,39.99,USD,False
+C000152,24,Male,Austin,South,2025-02-17,organic_search,quarterly,111.57,USD,True
+C000153,18,Male,Houston,South,2024-05-13,influencer,monthly,39.99,USD,True
+C000154,29,Female,Chicago,Midwest,2024-10-02,influencer,monthly,39.99,USD,False
+C000155,33,Male,Boston,Northeast,2024-02-18,affiliate,quarterly,111.57,USD,True
+C000156,52,Male,Denver,West,2024-11-01,organic_search,annual,407.9,USD,False
+C000157,35,Male,Atlanta,South,2024-03-15,email_campaign,annual,407.9,USD,True
+C000158,44,Female,New York,Northeast,2024-07-27,affiliate,annual,407.9,USD,True
+C000159,29,Male,Salt Lake City,West,2024-04-15,marketplace,quarterly,111.57,USD,False
+C000160,22,Male,Phoenix,West,2024-07-27,email_campaign,monthly,39.99,USD,True
+C000161,24,Female,Los Angeles,West,2025-02-07,organic_search,annual,407.9,USD,False
+C000162,27,Non-binary,Atlanta,South,2024-05-01,marketplace,monthly,39.99,USD,False
+C000163,55,Female,Portland,West,2024-03-12,email_campaign,monthly,39.99,USD,True
+C000164,26,Female,Chicago,Midwest,2024-02-19,organic_search,monthly,39.99,USD,False
+C000165,42,Female,Chicago,Midwest,2024-04-03,organic_search,quarterly,111.57,USD,False
+C000166,25,Male,Seattle,West,2024-12-15,marketplace,quarterly,111.57,USD,False
+C000167,43,Male,Seattle,West,2024-04-11,organic_search,annual,407.9,USD,False
+C000168,38,Female,Miami,South,2025-02-21,email_campaign,monthly,39.99,USD,False
+C000169,32,Male,Boston,Northeast,2024-05-18,paid_social,quarterly,111.57,USD,False
+C000170,34,Female,Minneapolis,Midwest,2024-05-07,email_campaign,quarterly,111.57,USD,False
+C000171,27,Female,Denver,West,2024-12-23,organic_search,annual,407.9,USD,False
+C000172,38,Male,Los Angeles,West,2024-10-05,email_campaign,monthly,39.99,USD,False
+C000173,29,Male,Houston,South,2024-08-27,referral,quarterly,111.57,USD,True
+C000174,22,Male,New York,Northeast,2024-03-22,affiliate,quarterly,111.57,USD,True
+C000175,21,Male,Phoenix,West,2024-11-15,organic_search,quarterly,111.57,USD,False
+C000176,36,Non-binary,Denver,West,2024-10-14,organic_search,monthly,39.99,USD,False
+C000177,50,Female,Houston,South,2025-02-16,organic_search,monthly,39.99,USD,False
+C000178,36,Female,Austin,South,2025-02-07,organic_search,monthly,39.99,USD,False
+C000179,33,Female,Salt Lake City,West,2024-10-02,marketplace,monthly,39.99,USD,True
+C000180,37,Male,Chicago,Midwest,2024-05-12,organic_search,quarterly,111.57,USD,False
+C000181,47,Male,Austin,South,2025-01-14,organic_search,quarterly,111.57,USD,False
+C000182,36,Male,Raleigh,South,2024-03-05,email_campaign,quarterly,111.57,USD,False
+C000183,30,Female,Miami,South,2024-10-09,paid_social,monthly,39.99,USD,False
+C000184,45,Female,Los Angeles,West,2024-03-27,paid_social,monthly,39.99,USD,False
+C000185,38,Male,Austin,South,2024-08-16,influencer,quarterly,111.57,USD,False
+C000186,49,Non-binary,Miami,South,2024-03-16,paid_social,quarterly,111.57,USD,True
+C000187,36,Female,Boston,Northeast,2025-02-07,affiliate,quarterly,111.57,USD,True
+C000188,22,Female,Denver,West,2024-03-14,influencer,quarterly,111.57,USD,False
+C000189,20,Female,Boston,Northeast,2024-10-08,paid_social,annual,407.9,USD,True
+C000190,51,Female,New York,Northeast,2024-05-20,influencer,annual,407.9,USD,True
+C000191,51,Female,Atlanta,South,2025-02-17,affiliate,quarterly,111.57,USD,True
+C000192,32,Female,Austin,South,2025-01-02,paid_social,monthly,39.99,USD,False
+C000193,30,Male,Salt Lake City,West,2025-01-12,email_campaign,monthly,39.99,USD,False
+C000194,49,Female,Denver,West,2024-10-04,paid_social,quarterly,111.57,USD,False
+C000195,23,Female,Los Angeles,West,2024-06-01,referral,monthly,39.99,USD,False
+C000196,25,Female,Houston,South,2024-10-26,email_campaign,monthly,39.99,USD,False
+C000197,40,Male,Miami,South,2024-02-07,organic_search,monthly,39.99,USD,False
+C000198,30,Female,Salt Lake City,West,2024-01-14,referral,annual,407.9,USD,False
+C000199,34,Female,Houston,South,2024-08-09,organic_search,monthly,39.99,USD,False
+C000200,32,Female,Los Angeles,West,2024-07-28,email_campaign,quarterly,111.57,USD,False
